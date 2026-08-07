@@ -1,0 +1,51 @@
+{
+  "name": "mimo-open-vision",
+  "version": "0.0.1",
+  "description": "Observer-only visual routing plugin for MiMoCode (ported from open-vision for OpenCode)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./tui": {
+      "import": "./dist/tui.js",
+      "types": "./dist/tui.d.ts"
+    }
+  },
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "mimo",
+    "mimocode",
+    "mimo-plugin",
+    "ai",
+    "vision",
+    "observer",
+    "multimodal"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cannebergeee/open-vision"
+  },
+  "dependencies": {
+    "@opentui/solid": ">=0.1.101"
+  },
+  "peerDependencies": {
+    "@mimo-ai/plugin": ">=0.1.9"
+  },
+  "peerDependenciesMeta": {
+    "@mimo-ai/plugin": {
+      "optional": true
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh-CN.md",
+    "INSTALL-mimo.md",
+    "open-vision.schema.json",
+    "LICENSE"
+  ]
+}
